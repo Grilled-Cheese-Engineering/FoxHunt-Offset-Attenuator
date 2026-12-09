@@ -56,8 +56,8 @@
 <h1 style="text-align:center; font-size:45px"><b>FoxHunt Offset Attenuator</b></h1>
 
 <div style="display:flex; justify-content:space-between; gap:5px">
-    <img src="./imgs/AttenuatorV2Assembled.jpeg" width="20%" height="auto">
-    <img src="./imgs/AttenuatorV2BKicad3D.png" width="20%" height="auto">
+    <img src="./imgs/attenassembledfront.png" width="20%" height="auto">
+    <img src="./imgs/AttenStepFinish.jpg" width="20%" height="auto">
     <img src="./imgs/AttenuatorV1IntermodTest.jpg" width="20%" height="auto">
 </div>
 
@@ -66,7 +66,9 @@ A simple foxhunt offset attenuator for radio direction finding! Original circuit
 
 This project was made **100% WITHOUT AI**. We do not use AI for Grilled Cheese Engineering Projects.
 
-This will be coming to our website for purchase very soon once I finish some stuff so keep your eyes out :)
+### Now Available for sale on our website!! : [Buy Now on Grilled-Cheese-Engineering.com](https://grilled-cheese-engineering.com/product/fox-hunt-offset-attenuator-v2)
+
+### Find the assembly and usage guide on our website! : [Build and Assembly Guide](https://grilled-cheese-engineering.com/foxhunt-offset-attenuator-v2-manual/)
 
 </div>
 <div class="section">
@@ -105,7 +107,7 @@ The V2 is also a tad cheaper than the V1 and the board is larger in size so a 9v
 
 ### Layout Version B
 
-This is the B version of the V2 Attenuator. This has all of the same functonality and (almost) all the same parts as layout A. This layout of the board is designed specifically to fit in a Lowes/Home Depot PVC conduit. This means the attenuator can be built directly into your Yagi antennas boom. It also lacks BNC connectors and has a larger power switch. This PCB is not ready yet and before it can be brought to market I will be making a custom 3d printed faceplate for the anttenuator. Check back for updates soon!
+This is the B version of the V2 Attenuator. This has all of the same functonality and (almost) all the same parts as layout A. This layout of the board is designed specifically to fit in a Lowes/Home Depot PVC conduit. This means the attenuator can be built directly into your Yagi antennas boom. It also lacks BNC connectors and has a larger power switch. PCBs are in but I will not be selling them yet.
 
 ![A picture showing a 3D rendering of the B layout of the V2 Attenuator](./imgs/AttenuatorV2BKicad3D.png "The V2 Attenuator B Layout")
 
